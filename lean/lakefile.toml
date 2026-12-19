@@ -1,0 +1,5 @@
+name = "ThirdIntersection"
+defaultTargets = ["ThirdIntersection"]
+
+[[lean_lib]]
+name = "ThirdIntersection"

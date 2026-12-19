@@ -1,0 +1,291 @@
+import ThirdIntersection.ARTAndAdjugate
+import ThirdIntersection.BaxterEdwardsIntegrability
+import ThirdIntersection.BhargavaHigherTensors
+import ThirdIntersection.BhargavaTensorBSD
+import ThirdIntersection.Char2Genus2IgusaSpecZ
+import ThirdIntersection.Constructions
+import ThirdIntersection.Counterexamples
+import ThirdIntersection.CubicNorm
+import ThirdIntersection.CubicSurfaceP3SpecZ
+import ThirdIntersection.DisjointMinorsAndFejer
+import ThirdIntersection.Extremal
+import ThirdIntersection.Factors
+import ThirdIntersection.FinitePoisson
+import ThirdIntersection.Genus2KummerTensor
+import ThirdIntersection.Genus3PlaneQuarticSpecZ
+import ThirdIntersection.IncidenceAssociativity
+import ThirdIntersection.IntegralModels
+import ThirdIntersection.IntegralPencils
+import ThirdIntersection.KernelPlane
+import ThirdIntersection.MontgomerySklyaninQ3
+import ThirdIntersection.Moore
+import ThirdIntersection.Nets
+import ThirdIntersection.NonFlexCubicPairingSpecZ
+import ThirdIntersection.OrbitRigidity
+import ThirdIntersection.PrimeCounts
+import ThirdIntersection.PrimeProducts
+import ThirdIntersection.QuadricIntersectionP3SpecZ
+import ThirdIntersection.QuarticCheck
+import ThirdIntersection.RankThreeAndPencils
+import ThirdIntersection.RankTwoAndFrey
+import ThirdIntersection.RowSpaces
+import ThirdIntersection.ShortMatrices
+import ThirdIntersection.ShortPairs
+import ThirdIntersection.WeierstrassSymmetry
+
+open ThirdIntersection.GeneralCubicSpecZ ThirdIntersection.CayleyBacharachSpecZ
+#print axioms theta2_explicit_pol
+#print axioms cubic10_integral_hessian_mod23_and_cyclic_symmetry
+#print axioms cubic10_aronhold_hessian_sklyanin_det
+#print axioms cubic10_universal_bosma_lenstra_2law_completeness_specZ
+#print axioms cubic10_chord_tangent_involution_specZ
+#print axioms cubic10_universal_cayley_bacharach_syzygy_specZ
+#print axioms cubic10_cayley_bacharach_nonflex_associativity_specZ
+#print axioms cubic10_T_translation_bootstrap_specZ
+#print axioms ThirdIntersection.incidence_associativity
+#print axioms ThirdIntersection.not_cb_at_origin
+#print axioms ThirdIntersection.addO_assoc_at_origin
+#print axioms ThirdIntersection.addO_assoc_of_line_class
+#print axioms ThirdIntersection.TateAronhold10SpecZ.tate_aronhold10_universal_1728_identity
+#print axioms ThirdIntersection.NonFlexCubicPairingSpecZ.miller_cocycle_exact_div_ring
+#print axioms ThirdIntersection.QuadricIntersectionP3SpecZ.quadric_intersection_cremona_4th_point_specZ
+#print axioms ThirdIntersection.Genus3PlaneQuarticSpecZ.genus3_nonflex_cubic_conic_jacobian_specZ
+
+#print axioms ThirdIntersection.TensorCurves.tensor_chord_preserves_curve
+#print axioms ThirdIntersection.HesseSymmetries.weyl_heisenberg_weil_pairing_e3
+#print axioms ThirdIntersection.TensorAssociativity.weyl_heisenberg_shift_is_exact_3torsion_translation
+#print axioms ThirdIntersection.WeierstrassTensor.weierstrass_cm_endomorphism_homomorphism
+#print axioms ThirdIntersection.MontgomeryQ3.montgomery_2torsion_translation_and_exceptional_locus
+#print axioms ThirdIntersection.EdwardsQ4.edwards_sklyanin_q4_exterior_product_and_kernel
+#print axioms ThirdIntersection.EdwardsQ4.edwards_add_formula_preserves_quadrics
+#print axioms ThirdIntersection.BaxterEdwards.baxter_8vertex_qybe_from_edwards_add
+#print axioms ThirdIntersection.BaxterEdwards.baxter_pauli_z2xz2_and_torsion_gauge_symmetries
+#print axioms ThirdIntersection.BaxterEdwards.baxter_3site_transfer_matrix_commutativity_exact
+#print axioms ThirdIntersection.BhargavaBSD.bhargava_2x2x2_cube_cayley_hyperdeterminant_invariance
+#print axioms ThirdIntersection.BhargavaBSD.bhargava_2x2x2_gauss_composition_and_norm_law
+#print axioms ThirdIntersection.BhargavaHigher.delone_faddeev_bhargava_cubic_ring_tensor
+#print axioms ThirdIntersection.BhargavaHigher.bhargava_2x3x3_quartic_resolvent_sl3_invariance
+#print axioms ThirdIntersection.BhargavaBSD.selmer4_edwards_2x4x4_pencil_invariant_quartic_and_disc
+#print axioms ThirdIntersection.QuadricIntersectionP3SpecZ.sym4_even_det_eq_pfaff_sq_plus_4psi
+#print axioms ThirdIntersection.QuadricIntersectionP3SpecZ.quartic_Psq_plus_4H_disc_div256_Z
+#print axioms ThirdIntersection.Genus3PlaneQuarticSpecZ.steiner_vinnikov_adjugate_rank1_specZ
+#print axioms ThirdIntersection.DoubleCover.jacobi_trace_gradient_dual_specZ
+#print axioms ThirdIntersection.Genus3SL3SL4CuspCuttingSpecZ.sl4_cusp_11_12_forced_node_specZ
+#print axioms ThirdIntersection.Genus3SL3SL4CuspCuttingSpecZ.sl3_sl4_bitangent_cusp_perfect_square_specZ
+#print axioms ThirdIntersection.Genus3SL3SL4CuspCuttingSpecZ.sl3_sl4_flex_cusp_triple_zero_specZ
+#print axioms ThirdIntersection.DoubleCover.integral_quadric_net_del_pezzo_deg2_specZ
+#print axioms ThirdIntersection.CubicSurfaceP3SpecZ.cubic_surface_det_hess4_eq_4_hess4Int_specZ
+#print axioms ThirdIntersection.CubicSurfaceP3SpecZ.fermat_cubic_surface_27_lines_lie_on_surface
+#print axioms ThirdIntersection.CubicSurfaceP3SpecZ.fermat_tritangent_plane_factorization
+#print axioms ThirdIntersection.Char2Genus2IgusaSpecZ.genus2_char2_singularity_resultant_criterion
+#print axioms ThirdIntersection.Char2Genus2IgusaSpecZ.cantor_artin_schreier_reduction_invariant_specZ
+#print axioms ThirdIntersection.Char2Genus2IgusaSpecZ.cantor_artin_schreier_composition_invariant_specZ
+#print axioms ThirdIntersection.Genus2Kummer.hadamard4_involution_and_parseval
+#print axioms ThirdIntersection.Genus2Kummer.kummer_quartic_and_gradient_at_theta
+#print axioms ThirdIntersection.Genus2Kummer.kummer_quartic_permutations_and_signs
+#print axioms ThirdIntersection.Genus2Kummer.kummer_doubling_signs_and_minors
+#print axioms ThirdIntersection.DoubleCover.even_sextic_cubic_changes
+#print axioms ThirdIntersection.BhargavaBSD.congruent_number_triangle_and_4descent_quadric_bijection
+#print axioms ThirdIntersection.edwards_solves_block
+#print axioms ThirdIntersection.recover_middle_weights
+#print axioms ThirdIntersection.triangle_doubling
+#print axioms ThirdIntersection.RankThreeAndPencils.baxter_pauli_quadric_pencil_2e8_specZ
+#print axioms ThirdIntersection.RankTwoAndFrey.universal_minimal_frey_2e12_reduction_specZ
+#print axioms ThirdIntersection.RankTwoAndFrey.cremona_389a1_rank2_and_split_mult_specZ
+#print axioms ThirdIntersection.RankTwoAndFrey.sym4_rank2_block_exact_p3_ekedahl_criterion_specZ
+#print axioms ThirdIntersection.RankThreeAndPencils.sym4_rank3_block_exact_codim2_criterion_specZ
+#print axioms ThirdIntersection.residual_sum
+#print axioms ThirdIntersection.tangent_cover
+#print axioms ThirdIntersection.covering_difference
+#print axioms ThirdIntersection.OrbitRigidity.universal_sl4_orbit_rigidity_specZ
+#print axioms ThirdIntersection.LowerSets.isLowerSym_mem_symLowers16
+#print axioms ThirdIntersection.HyperflexWeights.seven_minimal_singular_strata_forced_singular_specZ
+#print axioms ThirdIntersection.HyperflexWeights.marked_hyperflex_bitangent_flex_identities_specZ
+#print axioms ThirdIntersection.HyperflexWeights.dichotomy_672_smooth_and_unmarked
+#print axioms ThirdIntersection.HyperflexWeights.universal_5d_sl3_sl4_compactness_all_smooth_specZ
+#print axioms ThirdIntersection.HyperflexWeights.universal_5d_sl3_sl4_compactness_unmarked_smooth_specZ
+#print axioms ThirdIntersection.Genus3SL3SL4CuspCuttingSpecZ.farkas_duality_5d_soundness
+#print axioms ThirdIntersection.Genus3SL3SL4CuspCuttingSpecZ.all_31_generic_sl3_sl4_cusps_le_28_certified
+#print axioms ThirdIntersection.QuarticCheck.counts
+#print axioms ThirdIntersection.QuarticCheck.exact_coverage
+#print axioms ThirdIntersection.QuaternionAndMonodromy.sp6_even_and_odd_obstruction_witnesses
+#print axioms ThirdIntersection.Nets.two_fixed_forms
+#print axioms ThirdIntersection.QuaternionAndMonodromy.explicit_smooth_quartic_counterexample_specZ
+#print axioms ThirdIntersection.Nets.quartic_square
+#print axioms ThirdIntersection.QuaternionAndMonodromy.anisotropic_quad_descent
+#print axioms ThirdIntersection.QuaternionAndMonodromy.universal_quaternion_norm_sl4_no_integral_orbit
+#print axioms ThirdIntersection.Nets.norm_index
+#print axioms ThirdIntersection.QuaternionAndMonodromy.sym4_cubed_density_zero_and_chevalley_vinberg_law
+#print axioms ThirdIntersection.CongruenceIntervals.congruence_interval_count_bound
+#print axioms ThirdIntersection.LargePrimeGeometricSieve.schwartz_zippel_box_bound
+#print axioms ThirdIntersection.LargePrimeGeometricSieve.large_prime_divisors_count_le
+#print axioms ThirdIntersection.LargePrimeGeometricSieve.large_prime_poly_roots_in_box
+#print axioms ThirdIntersection.LargePrimeGeometricSieve.bhargava_large_prime_geometric_sieve_p_gt_X
+#print axioms ThirdIntersection.LargePrimeGeometricSieve.multiPseudoElim_divides
+#print axioms ThirdIntersection.LargePrimeProjection.noether_shear_witness_exists
+#print axioms ThirdIntersection.LargePrimeProjection.automatic_poly_height_exp
+#print axioms ThirdIntersection.LargePrimeProjection.bhargava_large_prime_sieve_nonmonic_const_lead
+#print axioms ThirdIntersection.LargePrimeProjection.bhargava_large_prime_sieve_arbitrary_lead_split
+#print axioms ThirdIntersection.Nets.two_minors
+
+#print axioms ThirdIntersection.CubicNorm.multiplication_determinant
+#print axioms ThirdIntersection.CubicNorm.prime_cubic_norm_ge_one
+#print axioms ThirdIntersection.IntegralPencils.split_basis_fiberwise_brauer_obstruction
+#print axioms ThirdIntersection.IntegralPencils.brauer_cancellation_cross_block_sl4_integralization
+
+namespace ThirdIntersection
+
+theorem two_extreme_patterns :
+    ThirdIntersection.HyperflexWeights.sliceOf5D 1 (-10) (-9) (-3) 3 9 = ThirdIntersection.LowerSets.ofMask 63 ∧
+    ThirdIntersection.HyperflexWeights.sliceOf5D 1 (-4) (-9) (-3) 3 9 = ThirdIntersection.LowerSets.ofMask 23 ∧
+    ThirdIntersection.HyperflexWeights.sliceOf5D 1 14 (-9) (-3) 3 9 = ThirdIntersection.LowerSets.ofMask 0 ∧
+    ThirdIntersection.HyperflexWeights.sliceOf5D 1 (-8) (-6) (-6) 2 10 = ThirdIntersection.LowerSets.ofMask 55 ∧
+    ThirdIntersection.HyperflexWeights.sliceOf5D 1 0 (-6) (-6) 2 10 = ThirdIntersection.LowerSets.ofMask 19 ∧
+    ThirdIntersection.HyperflexWeights.sliceOf5D 1 8 (-6) (-6) 2 10 = ThirdIntersection.LowerSets.ofMask 0 := by
+  decide
+
+#print axioms two_extreme_patterns
+
+theorem one_missing_entry :
+    ∀ n : Int, 1 ≤ n →
+    12*n - 2 - 6*n - 6*n < 0 ∧ 0 ≤ 12*n - 2 - 6*n + 2*n ∧
+    0 ≤ 12*n + 1 - 6*n - 6*n ∧
+    12*(12*n)*29 - 16*3 - 18*(8*n) = 12*(12*n)*28 - 48 := by
+  intro n hn
+  omega
+
+#print axioms one_missing_entry
+
+end ThirdIntersection
+#print axioms ThirdIntersection.EkedahlBhargavaCompleteSieve.schwartz_zippel_mod_prime
+#print axioms ThirdIntersection.EkedahlBhargavaCompleteSieve.single_prime_codim2_box_bound
+#print axioms ThirdIntersection.EkedahlBhargavaCompleteSieve.integer_inv_sq_telescoping_sum
+#print axioms ThirdIntersection.EkedahlBhargavaCompleteSieve.ekedahl_bhargava_complete_all_primes_sieve
+
+#print axioms ThirdIntersection.hesse_moore_rows
+#print axioms ThirdIntersection.ARTAndAdjugate.art_weierstrass_translation_specZ
+#print axioms ThirdIntersection.ARTAndAdjugate.art_tate_invariants_exact_specZ
+#print axioms ThirdIntersection.ARTAndAdjugate.art_row_shear_equiv_specZ
+#print axioms ThirdIntersection.ARTAndAdjugate.adj3_rank1_outer_product_specZ
+#print axioms ThirdIntersection.Genus3ModP2NodeTail.modp2_node_lift_expansion_specZ
+#print axioms ThirdIntersection.Genus3ModP2NodeTail.modp2_node_lift_invariance_int
+#print axioms ThirdIntersection.Genus3ModP2NodeTail.modp2_rank3_node_det_regularity_iff
+#print axioms ThirdIntersection.Genus3ModP2NodeTail.six_pivot_sublattice_box_bound
+#print axioms ThirdIntersection.Genus3ModP2NodeTail.projective_node_pair_count_le
+#print axioms ThirdIntersection.Genus3ModP2NodeTail.modp2_node_three_range_bounds
+#print axioms ThirdIntersection.ChebyshevModP2.primorial_le_pow4
+#print axioms ThirdIntersection.ChebyshevModP2.chebyshev_range2_prime_count
+#print axioms ThirdIntersection.ChebyshevModP2.chebyshev_pi_upper_bound
+#print axioms ThirdIntersection.ChebyshevModP2.modp2_node_full_unconditional_tail_up_to_L
+#print axioms ThirdIntersection.MovingPoint.unit_pivots
+#print axioms ThirdIntersection.MovingPoint.one_mark_bound
+#print axioms ThirdIntersection.MovingPoint.all_marks_bound
+#print axioms ThirdIntersection.MovingPoint.moving_point_sieve
+#print axioms ThirdIntersection.MovingPoint.past_box
+#print axioms ThirdIntersection.ARTAndAdjugate.art_s3_symmetry_and_weierstrass_specZ
+#print axioms ThirdIntersection.ARTAndAdjugate.adj3_identities_and_all9_minors_specZ
+#print axioms ThirdIntersection.ARTAndAdjugate.adj3_example_3_14_Z
+
+#print axioms ThirdIntersection.Genus3ModP2Rank2Tail.rank2_modp2_all16_minors_specZ
+#print axioms ThirdIntersection.Genus3ModP2Rank2Tail.rank2_modp2_lift_existence_iff_det3
+#print axioms ThirdIntersection.Genus3ModP2Rank2Tail.modp2_combined_node_and_rank2_full_tail_up_to_L
+#print axioms ThirdIntersection.KernelPlane.plane_lift_iff
+#print axioms ThirdIntersection.KernelPlane.annihilator
+#print axioms ThirdIntersection.KernelPlane.block_bound
+#print axioms ThirdIntersection.KernelPlane.seven_entries
+#print axioms ThirdIntersection.KernelPlane.seven_bound
+#print axioms ThirdIntersection.KernelPlane.one_plane_bound
+#print axioms ThirdIntersection.KernelPlane.cell_count
+#print axioms ThirdIntersection.KernelPlane.all_planes_bound
+#print axioms ThirdIntersection.KernelPlane.joint_sieve
+#print axioms ThirdIntersection.KernelPlane.planes_past_box
+
+#print axioms ThirdIntersection.IntegralLattices.smooth_det_and_nullstellensatz
+#print axioms ThirdIntersection.IntegralLattices.smooth_no_sl4_or_scalar_integralization
+#print axioms ThirdIntersection.IntegralLattices.smooth_all_unit_fibers_tridiagonal_hw_plus1
+#print axioms ThirdIntersection.IntegralLattices.integral_lattice_operator_stability_specZ
+#print axioms ThirdIntersection.IntegralLattices.word_basis_forces_ph_containment
+#print axioms ThirdIntersection.IntegralModels.common_basis
+#print axioms ThirdIntersection.IntegralModels.volume_and_parity
+#print axioms ThirdIntersection.IntegralModels.periodic_box
+
+#print axioms ThirdIntersection.Counterexamples.cross_associator
+#print axioms ThirdIntersection.Counterexamples.det_polar
+#print axioms ThirdIntersection.Counterexamples.late_residue
+
+#print axioms ThirdIntersection.SegreVeroneseDual.segre_veronese_modp2_exact_duality_iff_specZ
+#print axioms ThirdIntersection.ShortPairs.pure_diagonals
+#print axioms ThirdIntersection.CharacterAverages.case1_P0_averaging_exact_orthogonality_specZ
+#print axioms ThirdIntersection.FinitePoisson.finite_group_poisson_summation_specZ
+#print axioms ThirdIntersection.HyperbolaAndFejer.bartlett_fourier_is_dirichlet_norm_sq
+#print axioms ThirdIntersection.SegreVeroneseDual.segre_veronese_unique_lift_24_coords_modp2
+#print axioms ThirdIntersection.SegreVeroneseDual.segre_veronese_modular_hyperbola_and_p_gt_L_exponents
+#print axioms ThirdIntersection.HyperbolaAndFejer.cauchy_schwarz_shift_hyperbola_bound
+#print axioms ThirdIntersection.HyperbolaAndFejer.hyperbola_diag_count_le_log2
+#print axioms ThirdIntersection.HyperbolaAndFejer.modp2_hyperbola_all_shifts_count_le
+#print axioms ThirdIntersection.HyperbolaAndFejer.case1_segre_veronese_p_gt_L_7_6_log_bound
+#print axioms ThirdIntersection.DisjointMinorsAndFejer.two_disjoint_minors_6pivot_uniqueness_modp2
+#print axioms ThirdIntersection.DisjointMinorsAndFejer.two_disjoint_minors_sharp_log2_L4_over_3_bound
+#print axioms ThirdIntersection.ShortPairs.small_minor
+#print axioms ThirdIntersection.ShortPairs.separated_pairs
+#print axioms ThirdIntersection.ShortPairs.primitive_row
+#print axioms ThirdIntersection.DisjointMinorsAndFejer.dirichlet_telescoping_identity_specZ
+#print axioms ThirdIntersection.DisjointMinorsAndFejer.iterated_fejer_fourier_pow_and_shell_convergence_specZ
+
+#print axioms ThirdIntersection.Columns.column_divisors
+#print axioms ThirdIntersection.Columns.volume_in_coordinates
+#print axioms ThirdIntersection.Columns.maximal_determinant_count
+#print axioms ThirdIntersection.Columns.height_sum
+#print axioms ThirdIntersection.PrimeCounts.prime_step
+#print axioms ThirdIntersection.PrimeCounts.event_discrepancy
+#print axioms ThirdIntersection.PrimeCounts.large_values
+
+#print axioms ThirdIntersection.RowSpaces.complementary_minors
+#print axioms ThirdIntersection.RowSpaces.principal_area
+#print axioms ThirdIntersection.RowSpaces.common_direction
+#print axioms ThirdIntersection.RowSpaces.plane_height
+#print axioms ThirdIntersection.RowSpaces.graph_volume
+#print axioms ThirdIntersection.RowSpaces.graph_normal
+#print axioms ThirdIntersection.RowSpaces.schur_entry
+#print axioms ThirdIntersection.RowSpaces.residual_plane
+#print axioms ThirdIntersection.RowSpaces.graph_budget
+#print axioms ThirdIntersection.RowSpaces.tangent_comparison
+
+#print axioms ThirdIntersection.PrimeProducts.listProd_sq_dvd_of_distinct_primes
+#print axioms ThirdIntersection.PrimeProducts.small_product
+#print axioms ThirdIntersection.PrimeProducts.critical_value
+
+#print axioms ThirdIntersection.Extremal.maximum_weights
+#print axioms ThirdIntersection.Extremal.maximum_net
+#print axioms ThirdIntersection.Extremal.universal_net
+#print axioms ThirdIntersection.Extremal.shell_sum
+
+#print axioms ThirdIntersection.Factors.two_parameters
+#print axioms ThirdIntersection.Factors.digit_test
+#print axioms ThirdIntersection.Factors.corner_pairing
+#print axioms ThirdIntersection.Factors.binary_evaluation
+#print axioms ThirdIntersection.Factors.reduced_square
+#print axioms ThirdIntersection.Factors.full_square
+#print axioms ThirdIntersection.Factors.tall_primes
+#print axioms ThirdIntersection.Factors.marked_variance
+#print axioms ThirdIntersection.Factors.next_digit
+#print axioms ThirdIntersection.Factors.parameter_order
+#print axioms ThirdIntersection.Factors.torus_point
+#print axioms ThirdIntersection.Factors.ten_ratios
+#print axioms ThirdIntersection.Factors.branch_jacobian
+
+#print axioms ThirdIntersection.kernel_operations
+#print axioms ThirdIntersection.residual_maps
+#print axioms ThirdIntersection.residual_cover
+#print axioms ThirdIntersection.ShortMatrices.adapted_minors
+#print axioms ThirdIntersection.ShortMatrices.primal_excision_forces_zero_minor
+#print axioms ThirdIntersection.ShortMatrices.m1_aB_zero_decomp_entry_specZ
+#print axioms ThirdIntersection.ShortMatrices.pencil_determinant_and_cross_term
+#print axioms ThirdIntersection.ShortMatrices.index_and_zero_pivot
+#print axioms ThirdIntersection.ShortMatrices.line_weight
+#print axioms ThirdIntersection.ShortMatrices.plane_weight
+#print axioms ThirdIntersection.ShortMatrices.pencil_weight
+#print axioms ThirdIntersection.ShortMatrices.plane_mark_nonsplit_pencil_det
+#print axioms ThirdIntersection.ShortMatrices.line_height_exponents
+#print axioms ThirdIntersection.ShortMatrices.plane_cutoff_exponents
+#print axioms ThirdIntersection.ShortMatrices.occupied_prime_second_moment_floor
